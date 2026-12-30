@@ -1,0 +1,364 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AWSOME FARMS | Growing a Greener Future</title>
+
+
+<style>
+    .logo-img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.card-icon {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.card-icon img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+}
+
+.footer-logo {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    vertical-align: middle;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--green:#176b35;--dark:#09351d;--light:#eaf5ec;--gold:#e8bd45}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;color:#333;line-height:1.7}
+header{height:75px;background:white;display:flex;align-items:center;justify-content:space-between;padding:0 7%;position:sticky;top:0;z-index:1000;box-shadow:0 2px 12px #0002}
+.logo{text-decoration:none;color:var(--dark);font-weight:900;font-size:22px;display:flex;align-items:center;gap:8px}
+.logo span{color:var(--green)}
+.logo-icon{font-size:30px}
+nav{display:flex;align-items:center;gap:23px}
+nav a{text-decoration:none;color:#333;font-size:14px;font-weight:bold}
+nav a:hover,nav a.active{color:var(--green)}
+.login-btn{background:var(--green);color:white!important;padding:10px 20px;border-radius:5px}
+.hamburger{display:none;border:none;background:none;font-size:28px;color:var(--green);cursor:pointer}
+section{scroll-margin-top:75px}
+.hero{min-height:590px;background:linear-gradient(90deg,#052b19e8,#052b1960),url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1600') center/cover;display:flex;align-items:center;padding:70px 10%;color:white}
+.hero-content{max-width:650px}
+.tagline{color:var(--gold);font-weight:bold;letter-spacing:3px}
+.hero h1{font-size:clamp(40px,6vw,68px);line-height:1.2;margin:20px 0}
+.hero h1 span{color:#a5e7a0}
+.hero p{font-size:17px;margin-bottom:25px}
+.btn{display:inline-block;background:var(--green);color:white;text-decoration:none;border:0;padding:13px 25px;border-radius:5px;cursor:pointer;font-size:15px;margin:5px}
+.btn:hover{background:var(--dark);transform:translateY(-2px)}
+.gold{background:var(--gold);color:#222}
+.section{padding:75px 9%;text-align:center}
+.section h2{font-size:34px;color:var(--dark);margin-bottom:18px}
+.section>p{max-width:800px;margin:0 auto 20px}
+.subtitle{color:var(--green);font-weight:bold;letter-spacing:2px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:25px;margin-top:35px}
+.card{background:white;padding:30px 22px;border-radius:10px;box-shadow:0 5px 20px #0001;transition:.3s}
+.card:hover{transform:translateY(-8px);box-shadow:0 10px 25px #0002}
+.card-icon{font-size:48px;margin-bottom:12px}
+.card h3{color:var(--green);margin-bottom:12px}
+.features{background:var(--light)}
+.page-banner{background:linear-gradient(120deg,#09351d,#278147);padding:85px 20px;text-align:center;color:white}
+.page-banner h1{font-size:42px}
+.page-banner p{margin-top:10px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center;text-align:left;margin-top:35px}
+.about-grid img{width:100%;border-radius:12px}
+.about-grid h3{color:var(--green);margin:15px 0 8px}
+.cta{background:var(--dark);color:white;padding:65px 10%;text-align:center}
+.cta h2{font-size:32px;margin-bottom:12px}
+.contact-form{max-width:550px;margin:30px auto;display:flex;flex-direction:column;gap:15px}
+input,textarea{width:100%;padding:14px;border:1px solid #ddd;border-radius:5px;font-size:15px;font-family:inherit;outline-color:var(--green)}
+textarea{min-height:140px;resize:vertical}
+footer{background:#082c19;color:white;text-align:center;padding:30px 15px;font-size:14px}
+footer p{margin:5px}
+.social{margin-top:12px}
+.social a{color:#a5e7a0;text-decoration:none;margin:0 10px}
+.modal{display:none;position:fixed;inset:0;background:#000a;z-index:2000;align-items:center;justify-content:center;padding:20px}
+.modal-content{background:white;padding:35px;border-radius:12px;width:100%;max-width:420px;position:relative;text-align:center}
+.modal-content h2{color:var(--green);margin-bottom:20px}
+.modal-content form{display:flex;flex-direction:column;gap:15px}
+.close{position:absolute;right:15px;top:8px;border:none;background:none;font-size:28px;cursor:pointer}
+.modal-content p{margin-top:15px;font-size:13px}
+@media(max-width:850px){
+.hamburger{display:block}
+nav{display:none;position:absolute;top:75px;left:0;width:100%;background:white;flex-direction:column;padding:25px;gap:20px;box-shadow:0 10px 15px #0002}
+nav.show{display:flex}
+.about-grid{grid-template-columns:1fr}
+}
+@media(max-width:480px){
+.logo{font-size:18px}
+.hero{min-height:520px;padding:55px 7%}
+.hero h1{font-size:40px}
+.section{padding:55px 6%}
+.page-banner h1{font-size:32px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<a href="#home" class="logo">
+    <img src="images/logo farm.jpg" class="logo-img" alt="AWSOME FARMS">
+    AWESOME <span>FARMS</span>
+</a>
+
+
+
+<button class="hamburger" onclick="toggleMenu()" aria-label="Toggle menu">☰</button>
+
+<nav id="navMenu">
+<a href="#home" onclick="closeMenu()">Home</a>
+<a href="#about" onclick="closeMenu()">About</a>
+<a href="#services" onclick="closeMenu()">Services</a>
+<a href="#blog" onclick="closeMenu()">Blog</a>
+<a href="#contact" onclick="closeMenu()">Contact</a>
+<a href="#" class="login-btn" onclick="openLogin();return false">Login</a>
+</nav>
+</header>
+
+<!-- HOME -->
+<section class="hero" id="home">
+<div class="hero-content">
+<p class="tagline">WELCOME TO AWESOME FARMS</p>
+<h1>Growing Nature.<br><span>Feeding the Future.</span></h1>
+<p>We are committed to sustainable agriculture, quality farm products and creating a greener tomorrow.</p>
+<a href="#services" class="btn">Explore Our Services</a>
+<a href="#about" class="btn gold">Learn More</a>
+</div>
+</section>
+
+<section class="section">
+<p class="subtitle">WHO WE ARE</p>
+<h2>Welcome to AWESOME FARMS</h2>
+<p>At AWESOME FARMS, we believe agriculture is the foundation of a better future. We combine modern farming practices with sustainable methods to deliver quality agricultural products.</p>
+</section>
+
+<section class="section features">
+<h2>Why Choose Us?</h2>
+<div class="cards">
+<div class="card"><div class="card-icon"><img src="images/corn.jpg" class="logo-img" alt="AWSOME FARMS"></div><h3>Quality Products</h3><p>We focus on delivering quality agricultural produce.</p></div>
+<div class="card"><div class="card-icon"><img src="images/land.jpg" class="logo-img" alt="AWSOME FARMS"></div><h3>Sustainable Farming</h3><p>We promote environmentally responsible agriculture.</p></div>
+<div class="card"><div class="card-icon"><img src="images/tractor.jpg" class="logo-img" alt="AWSOME FARMS"></div><h3>Modern Technology</h3><p>We embrace modern farming techniques and innovation.</p></div>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<div class="page-banner">
+<h1>About AWESOME FARMS</h1>
+<p>Discover our passion for agriculture.</p>
+</div>
+<div class="section">
+<div class="about-grid">
+<img src="images/farm.jpg" alt="Green agricultural farmland">
+<div>
+<h2>Our Story</h2>
+<p>AWESOME FARMS is an agricultural business built around quality, innovation and sustainability. Our goal is to contribute to food production and agricultural development.</p>
+<h3>Our Mission</h3>
+<p>To provide quality agricultural products and services while encouraging sustainable farming practices.</p>
+<h3>Our Vision</h3>
+<p>To become a trusted agricultural brand known for excellence, innovation and positive impact.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+<div class="page-banner">
+<h1>Our Services</h1>
+<p>Discover what we offer.</p>
+</div>
+<div class="section">
+<h2>What We Do</h2>
+<div class="cards">
+<div class="card"><div class="card-icon"><img src="images/co.jpg" class="logo-img" alt="AWSOME FARMS"></div><h3>Crop Production</h3><p>Quality crop production using sustainable agricultural practices.</p></div>
+<div class="card"><div class="card-icon"><img src="images/chicken.jpg" class="logo-img" alt="AWSOME FARMS"></div><h3>Livestock Farming</h3><p>Responsible livestock management and farming solutions.</p></div>
+<div class="card"><div class="card-icon"><img src="images/bull.jpg" class="logo-img" alt="AWSOME FARMS"></div><h3>Agricultural Consultancy</h3><p>Guidance and support for agricultural development.</p></div>
+<div class="card"><div class="card-icon"><img src="images/plants.jpg" class="logo-img" alt="AWSOME FARMS"></div><h3>Farm Products</h3><p>Supplying quality agricultural products to customers.</p></div>
+</div>
+</div>
+</section>
+
+<!-- BLOG -->
+<section id="blog">
+<div class="page-banner">
+<h1>Our Farm Blog</h1>
+<p>Knowledge, ideas and agricultural updates.</p>
+</div>
+<div class="section">
+<h2>Latest Articles</h2>
+<div class="cards">
+<article class="card"><div class="card-icon"><img src="images/plants.jpg" class="logo-img" alt="AWSOME FARMS"></div><h3>Importance of Sustainable Farming</h3><p>Discover how sustainable agriculture helps protect our environment and improve food production.</p></article>
+<article class="card"><div class="card-icon"><img src="images/corn.jpg" class="logo-img" alt="AWSOME FARMS"></div><h3>Modern Crop Production</h3><p>Learn about modern methods of improving agricultural productivity.</p></article>
+<article class="card"><div class="card-icon"><img src="images/cow.jpg" class="logo-img" alt="AWSOME FARMS"></div><h3>Livestock Management</h3><p>Explore the importance of responsible livestock management.</p></article>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<div class="page-banner">
+<h1>Contact Us</h1>
+<p>We would love to hear from you.</p>
+</div>
+<div class="section">
+<h2>Get In Touch</h2>
+<p>Have questions about our farm products or services? Send us a message.</p>
+<form class="contact-form" id="contactForm">
+<input type="text" name="name" placeholder="Your Full Name" minlength="2" maxlength="100" required>
+<input type="email" name="email" placeholder="Your Email Address" required>
+<input type="text" name="subject" placeholder="Subject" minlength="2" maxlength="150" required>
+<textarea name="message" placeholder="Write your message..." minlength="10" maxlength="5000" required></textarea>
+<button class="btn" type="submit">Send Message</button>
+<p id="contactStatus" role="status" aria-live="polite"></p>
+</form>
+</div>
+</section>
+
+<section class="cta">
+<h2>Let's Grow Together!</h2>
+<p>Join AWESOME FARMS in building a sustainable agricultural future.</p>
+<a href="#contact" class="btn gold">Contact Us</a>
+</section>
+
+<footer>
+<h3>🌱 AWESOME FARMS</h3>
+<p>Growing Nature. Feeding the Future.</p>
+<p>© 2026 AWESOME FARMS. All Rights Reserved.</p>
+<div class="social">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</div>
+</footer>
+
+<!-- LOGIN MODAL -->
+<div class="modal" id="loginModal">
+<div class="modal-content">
+<button class="close" onclick="closeLogin()">×</button>
+<h2>Welcome Back</h2>
+<form id="loginForm">
+<input type="email" name="email" placeholder="Email Address" autocomplete="email" required>
+<input type="password" name="password" placeholder="Password" autocomplete="current-password" required>
+<button class="btn" type="submit">Login</button>
+</form>
+<form id="registerForm" style="display:none">
+<input type="text" name="name" placeholder="Full Name" minlength="2" maxlength="100" autocomplete="name" required>
+<input type="email" name="email" placeholder="Email Address" autocomplete="email" required>
+<input type="password" name="password" placeholder="Create Password (8 characters minimum)" minlength="8" maxlength="72" autocomplete="new-password" required>
+<button class="btn" type="submit">Create Account</button>
+</form>
+<p id="authStatus" role="status" aria-live="polite"></p>
+<p id="authSwitch">New customer? <a href="#" onclick="showRegister();return false">Create an account</a>.</p>
+</div>
+</div>
+
+<script>
+function toggleMenu(){
+document.getElementById("navMenu").classList.toggle("show");
+}
+
+function closeMenu(){
+document.getElementById("navMenu").classList.remove("show");
+}
+
+function openLogin(){
+document.getElementById("loginModal").style.display="flex";
+}
+
+function closeLogin(){
+document.getElementById("loginModal").style.display="none";
+}
+
+window.addEventListener("click",function(e){
+const modal=document.getElementById("loginModal");
+if(e.target===modal)closeLogin();
+});
+
+const authStatus = document.getElementById("authStatus");
+const loginForm = document.getElementById("loginForm");
+const registerForm = document.getElementById("registerForm");
+
+function showRegister(){
+  loginForm.style.display = "none";
+  registerForm.style.display = "flex";
+  document.getElementById("authSwitch").innerHTML = 'Already registered? <a href="#" onclick="showLogin();return false">Login</a>.';
+  authStatus.textContent = "";
+}
+function showLogin(){
+  registerForm.style.display = "none";
+  loginForm.style.display = "flex";
+  document.getElementById("authSwitch").innerHTML = 'New customer? <a href="#" onclick="showRegister();return false">Create an account</a>.';
+  authStatus.textContent = "";
+}
+async function submitAuth(form, endpoint){
+  const button = form.querySelector('button[type="submit"]');
+  button.disabled = true;
+  authStatus.textContent = "Please wait...";
+  try {
+    const response = await fetch(endpoint, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      credentials: "same-origin",
+      body: JSON.stringify(Object.fromEntries(new FormData(form).entries()))
+    });
+    const result = await response.json();
+    if (!response.ok) throw new Error(result.error || "Request failed.");
+    authStatus.textContent = result.message;
+    if (endpoint === "/api/register") showLogin();
+    else {
+      authStatus.textContent = result.message;
+      setTimeout(closeLogin, 1200);
+    }
+    form.reset();
+  } catch (error) {
+    authStatus.textContent = error.message;
+  } finally {
+    button.disabled = false;
+  }
+}
+loginForm.addEventListener("submit", function(e){
+  e.preventDefault();
+  submitAuth(this, "/api/login");
+});
+registerForm.addEventListener("submit", function(e){
+  e.preventDefault();
+  submitAuth(this, "/api/register");
+});
+
+document.getElementById("contactForm").addEventListener("submit", async function(e){
+  e.preventDefault();
+  const status = document.getElementById("contactStatus");
+  const button = this.querySelector('button[type="submit"]');
+  button.disabled = true;
+  status.textContent = "Sending your message...";
+  try {
+    const response = await fetch("/api/contact", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(Object.fromEntries(new FormData(this).entries()))
+    });
+    const result = await response.json();
+    if (!response.ok) throw new Error(result.error || "Unable to send your message.");
+    status.textContent = result.message;
+    this.reset();
+  } catch (error) {
+    status.textContent = error.message;
+  } finally {
+    button.disabled = false;
+  }
+});
+</script>
+
+</body>
+</html>
